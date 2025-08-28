@@ -1,0 +1,35 @@
+```python
+import random
+
+def generate_random_number():
+    return random.randint(1, 100)
+
+random_number = generate_random_number()
+
+if random_number % 2 == 0:
+    print("Random number is even.")
+else:
+    print("Random number is odd.")
+
+for i in range(random_number):
+    if i % 2 == 0:
+        print(i)
+
+def fibonacci(n):
+    if n <= 1:
+        return n
+    else:
+        return fibonacci(n-1) + fibonacci(n-2)
+
+print("Fibonacci sequence:")
+for i in range(random_number):
+    print(fibonacci(i))
+
+colors = ['red', 'blue', 'green', 'yellow']
+selected_color = random.choice(colors)
+print("Selected color:", selected_color)
+
+word = "hello"
+shuffled_word = ''.join(random.sample(word, len(word)))
+print("Shuffled word:", shuffled_word)
+```
